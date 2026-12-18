@@ -81,7 +81,7 @@ app.post("/api/ask", upload.single("image"), async (req, res) => {
     try {
         if (!ai) {
             return res.status(500).json({
-                error: "Gemini API key is missing. Check your .env file."
+                error: "Gemini API key is missing. Check your environment variables."
             });
         }
 
@@ -95,7 +95,6 @@ app.post("/api/ask", upload.single("image"), async (req, res) => {
 
         const image = req.file;
 
-        // Check required details
         if (!crop || !district) {
             return res.status(400).json({
                 error: "Please select a crop and district."
@@ -142,7 +141,7 @@ YOUR RESPONSIBILITIES:
    product label and consulting the local agricultural officer,
    KVK or ANGRAU expert.
 9. Consider the farmer's district in Andhra Pradesh.
-10. If you are uncertain, clearly say so.
+10. If uncertain, clearly say so.
 
 RESPONSE FORMAT:
 1. సమస్య / Problem
@@ -157,11 +156,11 @@ Keep the answer easy to understand and useful for a farmer.
         // 7. PREPARE GEMINI CONTENT
         // --------------------------------
 
-        const contents = [];
-
-        contents.push({
-            text: prompt
-        });
+        const contents = [
+            {
+                text: prompt
+            }
+        ];
 
         if (image) {
             contents.push({
@@ -210,13 +209,13 @@ Keep the answer easy to understand and useful for a farmer.
             errorMessage.includes("API key not valid")
         ) {
             return res.status(401).json({
-                error: "Invalid Gemini API key. Please check your .env file."
+                error: "Invalid Gemini API key. Please check your environment variables."
             });
         }
 
         if (errorStatus === 404) {
             return res.status(404).json({
-                error: "Gemini model not available. Check GEMINI_MODEL in .env."
+                error: "Gemini model not available. Check GEMINI_MODEL."
             });
         }
 
@@ -259,13 +258,13 @@ app.use((error, req, res, next) => {
 });
 
 // ------------------------------------
-// 10. START SERVER
+// 10. START SERVER FOR RENDER
 // ------------------------------------
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
     console.log("----------------------------------");
     console.log("🌱 Rythu Mitra server is running!");
-    console.log(`Website: http://localhost:${PORT}`);
+    console.log(`Port: ${PORT}`);
     console.log(`Gemini model: ${MODEL}`);
     console.log(`API key present: ${Boolean(API_KEY)}`);
     console.log("----------------------------------");
