@@ -1,0 +1,585 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans Telugu', 'Poppins', sans-serif;
+    background: #f7faf5;
+    color: #263629;
+    line-height: 1.7;
+}
+
+.navbar {
+    background: white;
+    padding: 15px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #21843b;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #21843b;
+}
+
+select, input, textarea {
+    font: inherit;
+}
+
+#siteLanguage {
+    padding: 9px;
+    border: 1px solid #21843b;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 470px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background:
+        linear-gradient(rgba(0,0,0,0.48), rgba(0,0,0,0.48)),
+        url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1600")
+        center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #258b3e;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.hero-button:hover,
+.submit-button:hover {
+    background: #176c2d;
+}
+
+.services {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.services h2,
+.assistant h2,
+.about h2 {
+    font-size: 30px;
+    color: #217c38;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.service-card {
+    background: white;
+    padding: 28px 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: transform 0.2s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card span {
+    font-size: 38px;
+}
+
+.service-card h3 {
+    margin: 12px 0;
+    color: #21843b;
+}
+
+.assistant {
+    padding: 65px 7%;
+    background: #edf5eb;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#farmerForm {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+#farmerForm label {
+    display: block;
+    font-weight: 600;
+    margin: 17px 0 7px;
+}
+
+#farmerForm select,
+#farmerForm textarea,
+#farmerForm input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8cc;
+    border-radius: 8px;
+    background: #fff;
+}
+
+#farmerForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.voice-section {
+    margin-top: 18px;
+}
+
+.voice-button {
+    padding: 11px 20px;
+    background: #e8f4e9;
+    border: 1px solid #21843b;
+    border-radius: 8px;
+    cursor: pointer;
+    color: #176c2d;
+    font-weight: 600;
+}
+
+#voiceStatus {
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+.submit-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #258b3e;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#imagePreview img {
+    max-width: 100%;
+    max-height: 250px;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+#result {
+    max-width: 700px;
+    margin: 25px auto 0;
+    padding: 18px;
+    border-radius: 10px;
+    background: white;
+    white-space: pre-wrap;
+}
+
+.about {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+footer {
+    background: #174f27;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 50px 6%;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    #farmerForm {
+        padding: 20px;
+    }
+}
+
+
+/* WEATHER INFORMATION */
+.weather-section {
+    padding: 65px 7%;
+    background: #f7faf5;
+    text-align: center;
+}
+
+.weather-section h2 {
+    font-size: 30px;
+    color: #217c38;
+    margin-bottom: 12px;
+}
+
+.weather-description, .weather-note {
+    max-width: 760px;
+    margin: 0 auto 22px;
+}
+
+.weather-panel {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 28px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.weather-panel label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.weather-panel select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd8cc;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.weather-button {
+    width: 100%;
+    margin-top: 14px;
+    padding: 13px;
+    border: 0;
+    border-radius: 8px;
+    background: #258b3e;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.weather-button:hover { background: #176c2d; }
+.weather-button:disabled { opacity: .65; cursor: wait; }
+.weather-status { margin-top: 12px; text-align: center; }
+
+.weather-current {
+    margin-top: 22px;
+    padding: 22px;
+    border-radius: 12px;
+    background: #edf5eb;
+}
+
+.weather-current-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.weather-temp { font-size: 42px; line-height: 1.2; font-weight: 700; color: #176c2d; }
+.weather-condition { font-size: 18px; font-weight: 600; }
+.weather-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.weather-metric {
+    padding: 13px;
+    background: #fff;
+    border-radius: 9px;
+    text-align: center;
+}
+.weather-metric strong { display: block; color: #217c38; font-size: 18px; }
+.weather-forecast-title { margin: 24px 0 12px; color: #217c38; }
+.weather-forecast {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 10px;
+}
+.weather-day {
+    padding: 14px 10px;
+    background: #f7faf5;
+    border: 1px solid #e1eadf;
+    border-radius: 10px;
+    text-align: center;
+}
+.weather-day strong { display: block; margin-bottom: 5px; }
+.weather-day .weather-day-icon { font-size: 25px; }
+.weather-day small { display: block; color: #526052; }
+.weather-advice {
+    margin-top: 18px;
+    padding: 14px;
+    border-left: 4px solid #258b3e;
+    background: #f7faf5;
+    border-radius: 6px;
+}
+.weather-credit { margin-top: 18px; font-size: 13px; color: #596659; text-align: center; }
+.weather-credit a { color: #176c2d; }
+.weather-note { margin-top: 18px; font-size: 14px; color: #596659; }
+
+@media (max-width: 700px) {
+    .weather-section { padding: 45px 6%; }
+    .weather-panel { padding: 18px; }
+    .weather-temp { font-size: 36px; }
+}
+
+
+/* CROP AGE-BASED CALENDAR */
+.crop-calendar-section {
+    padding: 65px 7%;
+    background: #f7faf5;
+}
+.crop-calendar-section h2 {
+    color: #217c38;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+.crop-calendar-description {
+    text-align: center;
+    margin: 0 auto 25px;
+    max-width: 760px;
+}
+.crop-calendar-form {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+.crop-calendar-form label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+.crop-calendar-form select,
+.crop-calendar-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd8ca;
+    border-radius: 8px;
+    background: #fff;
+}
+.crop-calendar-form input:disabled {
+    background: #f1f3f1;
+    cursor: not-allowed;
+}
+.calendar-help {
+    display: block;
+    margin-top: 6px;
+    color: #657365;
+}
+.calendar-button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px 18px;
+    border: 0;
+    border-radius: 8px;
+    background: #258b3e;
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.calendar-button:hover { background: #176c2d; }
+.calendar-button:disabled { opacity: .65; cursor: wait; }
+.calendar-status {
+    margin-top: 14px;
+    text-align: center;
+    color: #315c39;
+}
+.calendar-result {
+    margin-top: 16px;
+    padding: 18px;
+    border-radius: 10px;
+    background: #f1f8ef;
+    border: 1px solid #d5e7d2;
+    white-space: pre-wrap;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+.calendar-note {
+    max-width: 850px;
+    margin: 18px auto 0;
+    color: #5c6d5d;
+    font-size: 14px;
+}
+@media (max-width: 600px) {
+    .crop-calendar-section { padding: 45px 5%; }
+    .crop-calendar-form { padding: 20px; }
+    .crop-calendar-section h2 { font-size: 24px; }
+}
+
+
+/* Crop growth journey timeline */
+.crop-timeline {
+    max-width: 1000px;
+    margin: 24px auto 0;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #dce9d8;
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+.crop-timeline[hidden] { display: none; }
+.crop-timeline h3 {
+    color: #217c38;
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+.timeline-age {
+    width: fit-content;
+    margin: 0 auto 22px;
+    padding: 7px 14px;
+    border-radius: 30px;
+    background: #eaf5e7;
+    color: #245f31;
+    font-weight: 700;
+    text-align: center;
+}
+.timeline-track {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 12px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.timeline-step {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    padding: 14px 10px;
+    border: 1px solid #dce9d8;
+    border-radius: 10px;
+    background: #f4f6f4;
+}
+.timeline-step.timeline-completed {
+    background: #edf8ee;
+    border-color: #9bcda2;
+}
+.timeline-step.timeline-current {
+    background: #fff7df;
+    border: 2px solid #e3b642;
+    box-shadow: 0 3px 12px rgba(190, 145, 30, 0.12);
+}
+.timeline-step.timeline-upcoming {
+    background: #f3f5f8;
+    border-color: #d8dee8;
+}
+.timeline-number {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #64748b;
+    color: #fff;
+    font-weight: 700;
+}
+.timeline-completed .timeline-number { background: #258b3e; }
+.timeline-current .timeline-number { background: #c58b12; }
+.timeline-upcoming .timeline-number { background: #64748b; }
+.timeline-step strong { color: #285d32; line-height: 1.4; }
+.timeline-description { color: #647264; font-size: 13px; line-height: 1.5; }
+.timeline-status {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+.timeline-completed .timeline-status { background: #d8efdc; color: #216b30; }
+.timeline-current .timeline-status { background: #ffebad; color: #805900; }
+.timeline-upcoming .timeline-status { background: #e4e9f0; color: #526174; }
+.timeline-note {
+    margin-top: 18px;
+    color: #5c6d5d;
+    font-size: 13px;
+    text-align: center;
+}
+@media (max-width: 760px) {
+    .timeline-track { grid-template-columns: 1fr; }
+    .timeline-step {
+        display: grid;
+        grid-template-columns: 38px 1fr;
+        text-align: left;
+        justify-items: start;
+    }
+    .timeline-number { grid-row: span 2; }
+    .timeline-description { grid-column: 2; }
+    .crop-timeline { padding: 18px; }
+}

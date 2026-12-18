@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="te">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>రైతు మిత్ర | Rythu Mitra</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+    <div class="logo">🌱 రైతు మిత్ర</div>
+
+    <nav>
+        <a href="#home" data-te="హోమ్" data-en="Home">హోమ్</a>
+        <a href="#services" data-te="సేవలు" data-en="Services">సేవలు</a>
+        <a href="#assistant" data-te="AI సహాయకుడు" data-en="AI Assistant">AI సహాయకుడు</a>
+        <a href="#weather" data-te="వాతావరణం" data-en="Weather">వాతావరణం</a>
+        <a href="#crop-calendar" data-te="పంట క్యాలెండర్" data-en="Crop Calendar">పంట క్యాలెండర్</a>
+        <a href="#about" data-te="మా గురించి" data-en="About">మా గురించి</a>
+    </nav>
+
+    <select id="siteLanguage" aria-label="Select language">
+        <option value="te">తెలుగు</option>
+        <option value="en">English</option>
+    </select>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1 data-te="రైతు మిత్రకు స్వాగతం" data-en="Welcome to Rythu Mitra">
+            రైతు మిత్రకు స్వాగతం
+        </h1>
+
+        <p data-te="వ్యవసాయానికి మీ తెలివైన AI సహాయకుడు. పంట సమస్యలు, నేల ఆరోగ్యం మరియు వ్యవసాయ సలహాలను ఒకే చోట పొందండి."
+           data-en="Your smart AI farming assistant. Get help with crop problems, soil health and farming guidance in one place.">
+            వ్యవసాయానికి మీ తెలివైన AI సహాయకుడు. పంట సమస్యలు, నేల ఆరోగ్యం మరియు వ్యవసాయ సలహాలను ఒకే చోట పొందండి.
+        </p>
+
+        <a href="#assistant" class="hero-button"
+           data-te="ఇప్పుడే ప్రారంభించండి"
+           data-en="Get Started">
+            ఇప్పుడే ప్రారంభించండి
+        </a>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <h2 data-te="మా వ్యవసాయ సేవలు" data-en="Our Farming Services">
+        మా వ్యవసాయ సేవలు
+    </h2>
+
+    <div class="service-grid">
+
+        <div class="service-card">
+            <span>🌾</span>
+            <h3 data-te="పంట సమస్యలు" data-en="Crop Problems">పంట సమస్యలు</h3>
+            <p data-te="మీ పంట సమస్యలను గుర్తించడంలో సహాయం."
+               data-en="Get help identifying crop problems.">
+                మీ పంట సమస్యలను గుర్తించడంలో సహాయం.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <span>🌱</span>
+            <h3 data-te="నేల ఆరోగ్యం" data-en="Soil Health">నేల ఆరోగ్యం</h3>
+            <p data-te="నేల పరీక్షలు మరియు నేల ఆరోగ్యంపై సమాచారం."
+               data-en="Information about soil testing and soil health.">
+                నేల పరీక్షలు మరియు నేల ఆరోగ్యంపై సమాచారం.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <span>🧪</span>
+            <h3 data-te="ఎరువుల సమాచారం" data-en="Fertilizer Guidance">ఎరువుల సమాచారం</h3>
+            <p data-te="పంటలకు అవసరమైన పోషకాల గురించి తెలుసుకోండి."
+               data-en="Learn about nutrients needed by crops.">
+                పంటలకు అవసరమైన పోషకాల గురించి తెలుసుకోండి.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <span>🐛</span>
+            <h3 data-te="తెగుళ్లు మరియు వ్యాధులు" data-en="Pests and Diseases">తెగుళ్లు మరియు వ్యాధులు</h3>
+            <p data-te="పంటల్లో కనిపించే తెగుళ్లు మరియు వ్యాధుల గురించి తెలుసుకోండి."
+               data-en="Learn about common crop pests and diseases.">
+                పంటల్లో కనిపించే తెగుళ్లు మరియు వ్యాధుల గురించి తెలుసుకోండి.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <span>🌦️</span>
+            <h3 data-te="వాతావరణ సమాచారం" data-en="Weather Information">వాతావరణ సమాచారం</h3>
+            <p data-te="వ్యవసాయానికి ఉపయోగపడే వాతావరణ సమాచారం."
+               data-en="Weather information useful for farming.">
+                వ్యవసాయానికి ఉపయోగపడే వాతావరణ సమాచారం.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <span>🚜</span>
+            <h3 data-te="వ్యవసాయ మార్గదర్శకం" data-en="Farming Guide">వ్యవసాయ మార్గదర్శకం</h3>
+            <p data-te="ఆధునిక వ్యవసాయ పద్ధతులు మరియు సూచనలు."
+               data-en="Modern farming methods and useful guidance.">
+                ఆధునిక వ్యవసాయ పద్ధతులు మరియు సూచనలు.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="weather-section" id="weather">
+    <h2 data-te="వాతావరణ సమాచారం" data-en="Weather Information">వాతావరణ సమాచారం</h2>
+    <p class="weather-description"
+       data-te="మీ జిల్లాను ఎంచుకుని ప్రస్తుత వాతావరణం మరియు రాబోయే 5 రోజుల అంచనాను చూడండి."
+       data-en="Choose your district to view current weather and the 5-day forecast.">
+       మీ జిల్లాను ఎంచుకుని ప్రస్తుత వాతావరణం మరియు రాబోయే 5 రోజుల అంచనాను చూడండి.
+    </p>
+
+    <div class="weather-panel">
+        <label for="weatherDistrict" data-te="జిల్లా ఎంచుకోండి" data-en="Select District">జిల్లా ఎంచుకోండి</label>
+        <select id="weatherDistrict">
+            <option value="" data-te="మీ జిల్లాను ఎంచుకోండి" data-en="Select your district">మీ జిల్లాను ఎంచుకోండి</option>
+        </select>
+        <button type="button" id="weatherBtn" class="weather-button"
+                data-te="వాతావరణం చూడండి" data-en="Get Weather">వాతావరణం చూడండి</button>
+        <p id="weatherStatus" class="weather-status" aria-live="polite"></p>
+        <div id="weatherResult" aria-live="polite"></div>
+        <p class="weather-credit">
+            <span data-te="వాతావరణ డేటా:" data-en="Weather data:">వాతావరణ డేటా:</span>
+            <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+        </p>
+    </div>
+    <p class="weather-note"
+       data-te="గమనిక: వాతావరణ అంచనాలు మారవచ్చు. ముఖ్యమైన వ్యవసాయ నిర్ణయాలకు స్థానిక అధికారిక సూచనలను కూడా పరిశీలించండి."
+       data-en="Note: Forecasts can change. Check local official advisories before making important farming decisions.">
+       గమనిక: వాతావరణ అంచనాలు మారవచ్చు. ముఖ్యమైన వ్యవసాయ నిర్ణయాలకు స్థానిక అధికారిక సూచనలను కూడా పరిశీలించండి.
+    </p>
+</section>
+
+<section class="crop-calendar-section" id="crop-calendar">
+    <h2 data-te="🌱 పంట వయస్సు ఆధారిత సూచనలు" data-en="🌱 Crop Age-Based Guidance">🌱 పంట వయస్సు ఆధారిత సూచనలు</h2>
+    <p class="crop-calendar-description"
+       data-te="పంట పేరు, జిల్లా మరియు విత్తిన / నాటిన తేదీ నమోదు చేయండి. పంట వయస్సును బట్టి సూచనలు పొందండి."
+       data-en="Enter the crop, district and the date you sowed or transplanted it to get guidance based on crop age.">
+       పంట పేరు, జిల్లా మరియు విత్తిన / నాటిన తేదీ నమోదు చేయండి. పంట వయస్సును బట్టి సూచనలు పొందండి.
+    </p>
+
+    <form id="cropCalendarForm" class="crop-calendar-form">
+        <label for="calendarCrop" data-te="పంట పేరు" data-en="Crop Name">పంట పేరు</label>
+        <select id="calendarCrop" required>
+            <option value="" data-te="పంటను ఎంచుకోండి" data-en="Select Crop">పంటను ఎంచుకోండి</option>
+            <option value="Paddy" data-te="వరి" data-en="Paddy">వరి</option>
+            <option value="Cotton" data-te="పత్తి" data-en="Cotton">పత్తి</option>
+            <option value="Chilli" data-te="మిరప" data-en="Chilli">మిరప</option>
+            <option value="Groundnut" data-te="వేరుశనగ" data-en="Groundnut">వేరుశనగ</option>
+            <option value="Maize" data-te="మొక్కజొన్న" data-en="Maize">మొక్కజొన్న</option>
+            <option value="Tomato" data-te="టమాటా" data-en="Tomato">టమాటా</option>
+            <option value="Banana" data-te="అరటి" data-en="Banana">అరటి</option>
+            <option value="Turmeric" data-te="పసుపు" data-en="Turmeric">పసుపు</option>
+            <option value="Other" data-te="ఇతర పంట" data-en="Other">ఇతర పంట</option>
+        </select>
+
+        <label for="calendarOtherCrop" data-te="ఇతర పంట పేరు (అవసరమైతే)" data-en="Other crop name (if needed)">ఇతర పంట పేరు (అవసరమైతే)</label>
+        <input type="text" id="calendarOtherCrop" maxlength="60"
+               placeholder="పంట పేరు నమోదు చేయండి"
+               data-te-placeholder="పంట పేరు నమోదు చేయండి"
+               data-en-placeholder="Enter crop name">
+
+        <label for="calendarDistrict" data-te="జిల్లా" data-en="District">జిల్లా</label>
+        <select id="calendarDistrict" required>
+            <option value="" data-te="మీ జిల్లాను ఎంచుకోండి" data-en="Select District">మీ జిల్లాను ఎంచుకోండి</option>
+            <option>Alluri Sitharama Raju</option><option>Anakapalli</option><option>Anantapur</option>
+            <option>Annamayya</option><option>Bapatla</option><option>Chittoor</option>
+            <option>Dr. B.R. Ambedkar Konaseema</option><option>East Godavari</option><option>Eluru</option>
+            <option>Guntur</option><option>Kakinada</option><option>Krishna</option><option>Kurnool</option>
+            <option>Manyam</option><option>Markapuram</option><option>Nandyal</option><option>NTR</option>
+            <option>Palnadu</option><option>Parvathipuram Manyam</option><option>Polavaram</option>
+            <option>Prakasam</option><option>Sri Potti Sriramulu Nellore</option><option>Sri Sathya Sai</option>
+            <option>Srikakulam</option><option>Tirupati</option><option>Visakhapatnam</option>
+            <option>Vizianagaram</option><option>West Godavari</option><option>YSR Kadapa</option>
+        </select>
+
+        <label for="cropStartDate" data-te="పంట విత్తిన / నాటిన తేదీ" data-en="Date crop was sown / transplanted">పంట విత్తిన / నాటిన తేదీ</label>
+        <input type="date" id="cropStartDate" required>
+        <small class="calendar-help" data-te="విత్తిన తేదీ లేదా నారు నాటిన తేదీ నమోదు చేయండి. భవిష్యత్తు తేదీ ఎంచుకోలేరు." data-en="Enter the sowing date or transplanting date. Future dates are not allowed.">విత్తిన తేదీ లేదా నారు నాటిన తేదీ నమోదు చేయండి. భవిష్యత్తు తేదీ ఎంచుకోలేరు.</small>
+
+        <button type="submit" id="calendarSubmit" class="calendar-button" data-te="నా పంట సూచనలు చూపించండి" data-en="Get My Crop Guidance">నా పంట సూచనలు చూపించండి</button>
+        <p id="calendarStatus" class="calendar-status" aria-live="polite"></p>
+        <div id="calendarResult" class="calendar-result" aria-live="polite"></div>
+    </form>
+    <div id="cropTimeline" class="crop-timeline" aria-live="polite" hidden></div>
+    <p class="calendar-note" data-te="గమనిక: సూచనలు పంట వయస్సు ఆధారంగా AI రూపొందించే సాధారణ మార్గదర్శకం మాత్రమే. రకం, సీజన్, నేల మరియు స్థానిక పరిస్థితుల వల్ల దశలు మారవచ్చు. ముఖ్యమైన నిర్ణయాలకు స్థానిక వ్యవసాయ అధికారి / KVK సలహా తీసుకోండి." data-en="Note: These are general AI-generated suggestions based on crop age. Stages can vary by variety, season, soil and local conditions. Ask a local agriculture officer or KVK before making important decisions.">గమనిక: సూచనలు పంట వయస్సు ఆధారంగా AI రూపొందించే సాధారణ మార్గదర్శకం మాత్రమే. రకం, సీజన్, నేల మరియు స్థానిక పరిస్థితుల వల్ల దశలు మారవచ్చు. ముఖ్యమైన నిర్ణయాలకు స్థానిక వ్యవసాయ అధికారి / KVK సలహా తీసుకోండి.</p>
+</section>
+
+<section class="assistant" id="assistant">
+
+    <h2 data-te="AI వ్యవసాయ సహాయకుడు" data-en="AI Farming Assistant">
+        AI వ్యవసాయ సహాయకుడు
+    </h2>
+
+    <p class="section-description"
+       data-te="మీ పంట వివరాలను నమోదు చేసి, సమస్య గురించి వివరించండి."
+       data-en="Enter your crop details and describe the problem.">
+        మీ పంట వివరాలను నమోదు చేసి, సమస్య గురించి వివరించండి.
+    </p>
+
+    <form id="farmerForm">
+
+        <label for="language" data-te="మీ భాష" data-en="Your Language">
+            మీ భాష
+        </label>
+
+        <select id="language">
+            <option value="te-IN">తెలుగు</option>
+            <option value="en-IN">English</option>
+        </select>
+
+        <label for="crop" data-te="పంట పేరు" data-en="Crop Name">
+            పంట పేరు
+        </label>
+
+        <select id="crop" required>
+            <option value="" data-te="పంటను ఎంచుకోండి" data-en="Select Crop">పంటను ఎంచుకోండి</option>
+            <option value="Paddy" data-te="వరి" data-en="Paddy">వరి</option>
+            <option value="Cotton" data-te="పత్తి" data-en="Cotton">పత్తి</option>
+            <option value="Chilli" data-te="మిరప" data-en="Chilli">మిరప</option>
+            <option value="Groundnut" data-te="వేరుశనగ" data-en="Groundnut">వేరుశనగ</option>
+            <option value="Maize" data-te="మొక్కజొన్న" data-en="Maize">మొక్కజొన్న</option>
+            <option value="Tomato" data-te="టమాటా" data-en="Tomato">టమాటా</option>
+            <option value="Banana" data-te="అరటి" data-en="Banana">అరటి</option>
+            <option value="Turmeric" data-te="పసుపు" data-en="Turmeric">పసుపు</option>
+            <option value="Other" data-te="ఇతర పంట" data-en="Other">ఇతర పంట</option>
+        </select>
+
+        <label for="district" data-te="జిల్లా" data-en="District">
+            జిల్లా
+        </label>
+
+        <select id="district" required>
+            <option value="" data-te="మీ జిల్లాను ఎంచుకోండి" data-en="Select District">మీ జిల్లాను ఎంచుకోండి</option>
+            <option>Alluri Sitharama Raju</option>
+            <option>Anakapalli</option>
+            <option>Anantapur</option>
+            <option>Annamayya</option>
+            <option>Bapatla</option>
+            <option>Chittoor</option>
+            <option>Dr. B.R. Ambedkar Konaseema</option>
+            <option>East Godavari</option>
+            <option>Eluru</option>
+            <option>Guntur</option>
+            <option>Kakinada</option>
+            <option>Krishna</option>
+            <option>Kurnool</option>
+            <option>Manyam</option>
+            <option>Markapuram</option>
+            <option>Nandyal</option>
+            <option>NTR</option>
+            <option>Palnadu</option>
+            <option>Parvathipuram Manyam</option>
+            <option>Polavaram</option>
+            <option>Prakasam</option>
+            <option>Sri Potti Sriramulu Nellore</option>
+            <option>Sri Sathya Sai</option>
+            <option>Srikakulam</option>
+            <option>Tirupati</option>
+            <option>Visakhapatnam</option>
+            <option>Vizianagaram</option>
+            <option>West Godavari</option>
+            <option>YSR Kadapa</option>
+        </select>
+
+        <label for="stage" data-te="పంట దశ" data-en="Crop Stage">
+            పంట దశ
+        </label>
+
+        <select id="stage">
+            <option value="" data-te="పంట దశను ఎంచుకోండి" data-en="Select Crop Stage">పంట దశను ఎంచుకోండి</option>
+            <option value="Seedling" data-te="మొలక దశ" data-en="Seedling">మొలక దశ</option>
+            <option value="Vegetative" data-te="పెరుగుదల దశ" data-en="Vegetative">పెరుగుదల దశ</option>
+            <option value="Flowering" data-te="పూత దశ" data-en="Flowering">పూత దశ</option>
+            <option value="Fruiting" data-te="కాయ దశ" data-en="Fruiting">కాయ దశ</option>
+            <option value="Harvesting" data-te="కోత దశ" data-en="Harvesting">కోత దశ</option>
+        </select>
+
+        <label for="problem" data-te="మీ పంట సమస్యను వివరించండి" data-en="Describe Your Crop Problem">
+            మీ పంట సమస్యను వివరించండి
+        </label>
+
+        <textarea id="problem"
+            placeholder="మీ పంటలో ఏమి సమస్య ఉంది?"
+            data-te-placeholder="మీ పంటలో ఏమి సమస్య ఉంది?"
+            data-en-placeholder="What problem are you facing with your crop?"></textarea>
+
+        <div class="voice-section">
+            <button type="button" id="voiceBtn" class="voice-button">
+                🎤 <span data-te="మాట్లాడండి" data-en="Speak">మాట్లాడండి</span>
+            </button>
+
+            <p id="voiceStatus"></p>
+        </div>
+
+        <label for="cropImage" data-te="పంట ఫోటోను అప్‌లోడ్ చేయండి" data-en="Upload Crop Photo">
+            పంట ఫోటోను అప్‌లోడ్ చేయండి
+        </label>
+
+        <input type="file" id="cropImage" accept="image/png,image/jpeg,image/webp">
+
+        <div id="imagePreview"></div>
+
+        <button type="submit" class="submit-button"
+            data-te="వివరాలను సమర్పించండి"
+            data-en="Submit Details">
+            వివరాలను సమర్పించండి
+        </button>
+
+    </form>
+
+    <div id="result" aria-live="polite"></div>
+
+</section>
+
+<section class="about" id="about">
+    <h2 data-te="రైతు మిత్ర గురించి" data-en="About Rythu Mitra">
+        రైతు మిత్ర గురించి
+    </h2>
+
+    <p data-te="రైతులకు సులభమైన భాషలో వ్యవసాయ సమాచారం అందించడమే మా లక్ష్యం."
+       data-en="Our goal is to make useful farming information accessible to farmers in a simple language.">
+        రైతులకు సులభమైన భాషలో వ్యవసాయ సమాచారం అందించడమే మా లక్ష్యం.
+    </p>
+</section>
+
+<footer>
+    <p data-te="© 2026 రైతు మిత్ర. రైతుల కోసం రూపొందించబడింది."
+       data-en="© 2026 Rythu Mitra. Made for farmers.">
+        © 2026 రైతు మిత్ర. రైతుల కోసం రూపొందించబడింది.
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
